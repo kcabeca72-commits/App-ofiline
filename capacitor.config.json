@@ -1,0 +1,6 @@
+{
+  "appId": "com.kbeca.oficina",
+  "appName": "K-BEÇA",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
